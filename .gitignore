@@ -1,0 +1,17 @@
+# Backend
+Backend/target/
+Backend/.mvn/
+Backend/mvnw
+Backend/mvnw.cmd
+Backend/*.jar
+
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.log
